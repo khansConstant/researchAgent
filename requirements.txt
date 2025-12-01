@@ -1,0 +1,6 @@
+openai
+tweepy
+python-dotenv
+serpapi
+requests
+beautifulsoup4
